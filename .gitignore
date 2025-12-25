@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment files
+.venv
+venv/
+ENV/
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+
+# Log files
+*.log
+debug.log
+
+# Static/Media files
+static/
+media/
+
+# IDE Specific files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
